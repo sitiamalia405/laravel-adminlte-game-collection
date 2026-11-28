@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fff8e9">
+  <title>Susun Kata — Ruang Main</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css"><script defer src="../js/main.js"></script><script defer src="../js/tebak-kata.js"></script>
+</head>
+<body class="game-page">
+  <header class="topbar game-header"><a class="brand" href="../index.html"><span class="brand-mark">🎈</span><span>ruang<span class="brand-accent">main</span></span></a><button class="sound-toggle compact" type="button" data-sound-toggle aria-pressed="false" aria-label="Nyalakan suara">🔇 <span>Suara mati</span></button></header>
+  <main class="game-main"><a class="back-link" href="../index.html">← Kembali ke lobi</a>
+    <section class="game-shell" aria-labelledby="game-title">
+      <div class="game-title-row"><div><h1 id="game-title">Susun Kata 🔤</h1><p>Tebak emoji dan susun hurufnya dengan benar!</p></div><label class="difficulty-control" for="difficulty">Level <select id="difficulty"><option value="easy">Mudah</option><option value="medium">Sedang</option><option value="hard">Sulit</option></select></label></div>
+      <div class="stats-row"><div class="stat-box"><span class="stat-label">⭐ Skor</span><span class="stat-value" id="score">0</span></div><div class="stat-box"><span class="stat-label">❤️ Nyawa</span><span class="stat-value" id="lives">3</span></div><div class="stat-box"><span class="stat-label">⏱️ Waktu</span><span class="stat-value" id="time">90</span></div></div>
+      <div class="progress-track" aria-label="Sisa waktu"><div class="progress-fill" id="progress"></div></div>
+      <p class="game-message" id="message" aria-live="polite">Petunjuk emoji siap membantu!</p>
+      <div class="question-panel"><p class="question-label">Kata apakah ini?</p><div class="emoji-clue" id="emoji" aria-label="Petunjuk emoji">🐱</div><div class="scramble" id="scramble" aria-label="Huruf acak"></div></div>
+      <form class="answer-row" id="answer-form"><input class="answer-input" id="answer" type="text" inputmode="text" autocomplete="off" autocapitalize="none" placeholder="Ketik jawabanmu" aria-label="Jawaban"><button class="button button-purple" type="submit">Tebak!</button></form>
+      <div class="game-controls"><button class="button button-soft" id="hint" type="button">💡 Petunjuk</button><button class="button button-soft" id="restart" type="button">↻ Mulai ulang</button></div><p class="game-footer-note">Gunakan huruf acak sebagai bantuan. Jawaban salah mengurangi nyawa.</p>
+    </section>
+  </main>
+  <div class="overlay" id="result-overlay" hidden><section class="result-card" role="dialog" aria-modal="true" aria-labelledby="result-title"><div class="result-emoji" id="result-emoji">🎉</div><h2 id="result-title">Hebat!</h2><p id="result-text">Permainan selesai.</p><span class="result-score" id="final-score">0 poin</span><button class="button button-purple" id="play-again" type="button">Main lagi!</button><a class="button button-soft" href="../index.html">Kembali ke lobi</a></section></div>
+</body>
+</html>

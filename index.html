@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8e9">
+  <meta name="description" content="Kumpulan mini game seru untuk belajar dan bermain bersama!">
+  <title>Ruang Main — Game Seru untuk Semua</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="Ruang Main, beranda"><span class="brand-mark">🎈</span><span>ruang<span class="brand-accent">main</span></span></a>
+    <nav class="top-actions" aria-label="Menu utama">
+      <a class="nav-link" href="#pilih-game">Pilih Game</a>
+      <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="false" aria-label="Nyalakan suara">🔇 <span>Suara mati</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-width">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sparkle">✦</span> WAKTUNYA BERMAIN & BELAJAR</p>
+        <h1>Siap untuk<br><span class="text-pop">petualangan</span> seru?</h1>
+        <p class="hero-description">Pilih permainan favoritmu, asah otak, kumpulkan poin, dan pecahkan rekor terbaikmu!</p>
+        <a class="button button-primary hero-button" href="#pilih-game">Ayo bermain <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span class="avatar-dots">🧒 👧 🧑</span><span>Seru dimainkan sendiri atau bersama teman!</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi roket dan bintang" role="img">
+        <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        <span class="hero-star star-a">✦</span><span class="hero-star star-b">✦</span><span class="hero-star star-c">✧</span>
+        <span class="planet planet-one">🪐</span><span class="planet planet-two">⭐</span><span class="rocket">🚀</span>
+        <span class="hero-art-caption">Yuk, jelajahi!</span>
+      </div>
+    </section>
+
+    <section class="game-section page-width" id="pilih-game">
+      <div class="section-heading"><div><p class="eyebrow">PILIH PETUALANGANMU</p><h2>Game pilihan <span class="heading-emoji">🎮</span></h2></div><p class="section-hint">Pilih satu dan mulai bermain!</p></div>
+      <div class="game-grid">
+        <article class="game-card card-math">
+          <div class="game-art math-art"><span class="art-decoration">＋</span><span class="math-icon">🧮</span><span class="art-decoration">×</span></div>
+          <div class="game-card-content"><div class="card-meta"><span class="tag tag-orange">ASAH OTAK</span><span class="record">🏆 <span data-high-score="matematika">0</span></span></div><h3>Kuis Berhitung</h3><p>Hitung cepat dan jadilah jagoan angka!</p><a class="button button-orange" href="./games/matematika.html">Main sekarang <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="game-card card-words">
+          <div class="game-art words-art"><span class="letter-tile tile-one">A</span><span class="letter-tile tile-two">B</span><span class="letter-tile tile-three">C</span><span class="word-emoji">🦊</span></div>
+          <div class="game-card-content"><div class="card-meta"><span class="tag tag-purple">ASAH KATA</span><span class="record">🏆 <span data-high-score="tebak-kata">0</span></span></div><h3>Susun Kata</h3><p>Susun huruf dan tebak nama emoji!</p><a class="button button-purple" href="./games/tebak-kata.html">Main sekarang <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="game-card card-memory">
+          <div class="game-art memory-art"><span class="memory-card mini-card mini-one">🌈</span><span class="memory-card mini-card mini-two">🐸</span><span class="memory-card mini-card mini-three">🌈</span><span class="memory-card mini-card mini-four">?</span></div>
+          <div class="game-card-content"><div class="card-meta"><span class="tag tag-blue">LATIH MEMORI</span><span class="record">🏆 <span data-high-score="memori">0</span></span></div><h3>Kartu Memori</h3><p>Temukan pasangan kartu yang sama!</p><a class="button button-blue" href="./games/memori.html">Main sekarang <span aria-hidden="true">→</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="fun-strip page-width"><span class="fun-icon">💡</span><div><strong>Tips kecil, skor besar!</strong><p>Fokus, tarik napas, dan nikmati setiap permainan. Kamu pasti bisa!</p></div><span class="fun-stars" aria-hidden="true">✦ ✧ ✦</span></section>
+  </main>
+  <footer class="site-footer"><p>Dibuat dengan <span aria-label="cinta">💛</span> untuk para penjelajah cilik.</p><p class="footer-small">Skor tersimpan di perangkatmu.</p></footer>
+</body>
+</html>
